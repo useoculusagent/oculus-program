@@ -23,3 +23,5 @@ All notable changes to `oculus-program` are documented here.
 <!-- maintenance entry 14 on 2026-05-27 -->
 
 <!-- rev 9 -->
+
+<!-- rev 25 -->
