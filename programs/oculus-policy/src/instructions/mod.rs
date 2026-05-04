@@ -25,3 +25,5 @@ pub use close_policy::*;
 // pass 89
 
 // pass 94
+
+// pass 96
