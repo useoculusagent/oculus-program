@@ -1,0 +1,10 @@
+target/
+node_modules/
+.anchor/
+test-ledger/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+dist/
