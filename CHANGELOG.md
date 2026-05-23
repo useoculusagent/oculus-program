@@ -11,3 +11,5 @@ All notable changes to `oculus-program` are documented here.
 - Events: `SpendChecked`, `LimitBreached`, `AgentPaused`
 - Integration test for limit-breach rejection
 - CI matrix on push + PR
+
+<!-- maintenance entry 3 on 2026-05-27 -->
