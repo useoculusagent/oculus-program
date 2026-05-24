@@ -13,3 +13,5 @@ All notable changes to `oculus-program` are documented here.
 - CI matrix on push + PR
 
 <!-- maintenance entry 3 on 2026-05-27 -->
+
+<!-- maintenance entry 6 on 2026-05-27 -->
