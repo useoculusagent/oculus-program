@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to `oculus-program` are documented here.
+
+## [0.1.0] — 2026-05-26
+
+### Added
+- Initial Anchor scaffolding (`Anchor.toml`, `Cargo.toml`)
+- `Policy` account: per-agent PDA with daily limit + rolling window
+- Instructions: `init_policy`, `check_spend`, `pause_agent`, `close_policy`
+- Events: `SpendChecked`, `LimitBreached`, `AgentPaused`
+- Integration test for limit-breach rejection
+- CI matrix on push + PR
